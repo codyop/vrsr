@@ -1,0 +1,18 @@
+## Interface: 100007
+## Title: Vitae Rising Master Loot
+## Notes: SR +1 loot system (Group Loot funnel + adjudication). Early skeleton build.
+## Author: Vitae Rising
+## Version: 0.1.0
+## SavedVariables: VRML_DB
+
+
+Utils.lua
+Core.lua
+Comms.lua
+Roster.lua
+Ledger.lua
+SR.lua
+EJ.lua
+UI.lua
+Adjudicator.lua
+Loot.lua
